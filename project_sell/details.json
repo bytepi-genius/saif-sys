@@ -148,5 +148,21 @@
     "./assets/syspulse/p19.png",
     "./assets/syspulse/p20.png"
   ]
+},{
+  "id": "prod-008",
+  "name": "DataClean IQ — Excel & CSV Data Cleaning & Reporting [ React JS · Python FastAPI · Pandas · MySQL ]",
+  "description": "DataClean IQ is a production-oriented, full-stack Excel and CSV data-quality platform built with React, Vite, and Tailwind CSS on the frontend and Python FastAPI, Pandas, NumPy, openpyxl, SQLAlchemy, and MySQL on the backend. Users can upload .csv and .xlsx files (up to configurable size limits) and preview the dataset with pagination, or inspect the worksheets of a workbook before choosing one. A transparent profiling engine computes row and column counts, inferred data types, unique and distinct-value counts, missing and blank values, duplicate rows, empty rows and columns, numeric min/max/mean/median/std, categorical top-N frequencies, datetime parse diagnostics, and an overall data-quality score from 0 to 100. A dedicated report page renders these metrics as KPI cards, an animated quality-score ring, column-type distribution, missing-by-column bars, and per-column deep-dive drawers with histograms, top-10 category charts, and datetime ranges. Users can filter rows server-side with a composable filter builder (equals, not-equals, contains, starts-with, ends-with, greater-than, less-than, is-empty, is-not-empty), sort any column ascending or descending, and page through up to 200 rows per page without loading the entire dataset into the browser. Authentication is handled with bcrypt password hashing (passlib, pinned bcrypt 4.0.1), JWT tokens, per-user file isolation, and ownership checks on every file, analysis, export, and delete endpoint. Uploaded files are stored privately outside the web root under randomized names; the database holds only metadata. Users can export the full dataset or only the rows matching their current filters, in CSV or Excel format, with proper MIME types and safe filename handling. A delete flow removes the file row, its physical artifact, and cascades to any related analysis; a self-service account deletion removes the user and every uploaded file. The UI is fully responsive with a persistent sidebar, top bar, skeleton loaders, toast notifications, confirmation dialogs, keyboard-accessible drawers, and a polished split-screen login and registration experience. The project ships with PowerShell dev tooling (run.ps1 to boot the stack in one command, push.ps1 to commit and push to GitHub) so any future change can be shipped in under a minute.",
+  "price": "7999",
+  "photos": [
+    "./assets/dataclean/p1.png",
+    "./assets/dataclean/p2.png",
+    "./assets/dataclean/p3.png",
+    "./assets/dataclean/p4.png",
+    "./assets/dataclean/p5.png",
+    "./assets/dataclean/p6.png",
+    "./assets/dataclean/p7.png",
+    "./assets/dataclean/p8.png"
+  
+  ]
 }
 ]
