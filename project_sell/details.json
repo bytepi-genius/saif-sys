@@ -3,7 +3,7 @@
     "id": "prod-001",
     "name": "Dynamic Finance Tracker Web App [ Mysql  PHP  HTML  CSS  JS ]",
     "description": "Finance Tracker is a lightweight yet powerful personal finance application that runs entirely in the browser. It is designed for students, working professionals, and anyone who wants a clear, simple, and reliable way to manage their personal finances without the complexity of traditional accounting software.The app combines a clean, modern user interface with practical financial tools — giving you a real-time view of your income, spending, savings goals, and loan EMIs. It's fast, private, and works beautifully on any device.",
-    "price": "5999",
+    "price": "999",
     "photos": [
       "./assets/finance/login.png",
       "./assets/finance/login2.png",
@@ -25,7 +25,7 @@
     "id": "prod-002",
     "name": "Dynamic Marge Mint - PDF Editor - [ Python  Html CSS JS ]",
     "description": "Seamlessly Convert & Merge — Powerful, responsive, and blazing-fast PDF utilities in your browser. Convert JPG, PNG, and WEBP images into professional PDFs with drag-and-drop ease. Features include multi-file upload, smart arrange, background fix, border, crop, watermark, quality control, visual filters, page settings, page numbers, one-click optimize, PDF preview, and PDF merging. Built with Python (Flask, Pillow, ReportLab, pypdf) on the backend and HTML, CSS, and vanilla JavaScript on the frontend. Deployed live on Netlify and Render. Mobile-first responsive UI — tested on Galaxy S24 Ultra. Future scope: AI Image Analyzer, Resume Builder, and OCR Text Extractor.",
-    "price": "6999",
+    "price": "999",
     "photos": [
       "./assets/mergemint/s1.png",
       "./assets/mergemint/s2.png",
@@ -41,7 +41,7 @@
     "id": "prod-003",
     "name": "API Based Equation-Graph Generator [ HTML CSS JS API ]",
     "description": "Interactive Graph Plotter is a web-based mathematical graph visualization tool developed using HTML5, CSS3, JavaScript, and a Mathematics API to provide real-time visualization of mathematical equations and functions. The system allows users to enter equations such as sin(x), cos(x), tan(x), polynomial, exponential, logarithmic, and other mathematical functions and instantly generate their corresponding live graphs without refreshing the page. It supports 9 different graph formats, providing flexible ways to visualize and analyze mathematical expressions. The application also includes interactive graph controls, real-time equation processing, responsive design, and the ability to save generated graphs as PDF, making it a useful and user-friendly platform for learning, analyzing, and visualizing mathematical concepts.",
-    "price": "4999",
+    "price": "999",
     "photos": [
       "./assets/plotteriq/p1.png",
       "./assets/plotteriq/p2.png",
@@ -57,7 +57,7 @@
     "id": "prod-004",
     "name": "Android e-learning application - ready4stud [ Kotlin ]",
     "description": "Ready4Study is an e-learning application designed to provide students with an easy, interactive, and accessible platform for digital learning. The application is developed using XML for the frontend, Java for the backend, and Firebase as the database for storing and managing application data. It can provide students with access to learning materials, courses, study resources, and other educational content through a user-friendly interface. The main objective of Ready4Study is to make online education more convenient, organized, and accessible while providing students with a reliable platform for improving their knowledge and academic skills.",
-    "price": "8999",
+    "price": "999",
     "photos": [
       "./assets/learningapp/p1.png",
       "./assets/learningapp/p2.png",
@@ -94,7 +94,7 @@
   "id": "prod-005",
   "name": "PixelShrink - Web App [ Python Fast API  React JS ]",
   "description": "PixelShrink is a high-performance web-based image compression and optimization tool built using React for a fluid user interface and Python for robust backend processing. The platform allows users to upload single or multiple images, adjust compression quality metrics, and instantly shrink file sizes while preserving visual clarity. Featuring intelligent batch processing, real-time live previews, and drag-and-drop functionality, it provides an intuitive solution for web developers, photographers, and content creators looking to optimize media assets for faster web performance.",
-  "price": "4999",
+  "price": "999",
   "photos": [
     "./assets/pixelshrink/p1.png",
     "./assets/pixelshrink/p2.png",
@@ -108,7 +108,7 @@
   "id": "prod-007",
   "name": "ChatApp — Real-Time Chat [ React JS · Python FastAPI · Socket.IO · Redis · MySQL ]",
   "description": "ChatApp is a full-stack, real-time messaging platform built with React, Vite, and Tailwind CSS on the frontend and Python FastAPI with Socket.IO, Redis, and MySQL on the backend. It delivers instant one-to-one and group messaging with live delivery, typing indicators, presence, and read receipts — powered by a Redis Pub/Sub adapter that keeps multiple Socket.IO servers in sync. Users can share images and files with inline previews, reply to specific messages with scroll-to-context highlighting, react with emojis that persist across sessions, and delete messages either for themselves or for everyone with proper soft-delete semantics. Group chats support creator/admin/member roles, per-member permissions (add, remove, send), custom avatars, descriptions, and full member CRUD. A dedicated poll system lets users create single or multiple-choice polls with optional anonymity, auto-close timers, live percentage results, voter insights, and creator-only controls. Security is handled with bcrypt password hashing, JWT authentication, membership checks on every socket event, rate limiting via Redis, and CORS restricted to trusted origins. The UI is fully mobile-responsive with a slide-in sidebar, glassmorphism surfaces, animated typing dots, image lightboxes, chat wallpapers with adjustable blur and darkness, and customizable accent colors — all persisted per user. A built-in notification system combines in-app toasts, unread badges, and browser push (VAPID) so users never miss a message. Ideal for teams, friend groups, study circles, and anyone who wants a fast, private, self-hostable alternative to mainstream messaging apps.",
-  "price": "9999",
+  "price": "999",
   "photos": [
     "./assets/Chatapp/p1.png",
     "./assets/Chatapp/p2.png",
@@ -125,7 +125,7 @@
   "id": "prod-008",
   "name": "SysPulse — Windows System Monitoring Agent + Fleet Dashboard [ Python · psutil · FastAPI · SQLAlchemy · Chart.js ]",
   "description": "SysPulse is a production-oriented Windows monitoring platform with two layers: a lightweight read-only agent that runs on each machine, and a self-hostable fleet dashboard that visualizes hundreds to thousands of agents in real time. The agent is a standalone Windows executable (no Python required on target machines) built with Python 3.12, psutil, and requests, packaged with PyInstaller. It collects real CPU usage, RAM usage, per-disk capacity and free space, system uptime, hostname, OS name and build, CPU architecture, and agent version every 30 seconds by default, with a configurable interval between 5 and 3600 seconds. Metrics are written to a rotating log file (5 MB x 3 backups) with automatic secret redaction, and printed to a clean console summary that shows CPU %, RAM used/total, per-volume disk usage, uptime, last and next collection times, and agent status. The agent stops cleanly with Ctrl+C, flushes logs, and never reports fabricated values. Configuration lives in a single external agent.json with validation, safe defaults, and environment-variable overrides (SYSPULSE_INTERVAL_SECONDS, SYSPULSE_LOG_LEVEL, SYSPULSE_LOG_DIR). The packaged EXE reads agent.json next to itself and writes logs next to itself, so deployment is drag-and-drop. Network transmission is disabled by default; when enabled it uses HTTPS only, TLS certificate verification is never disabled, retries are bounded with backoff on 5xx and 429, and the bearer token is read from the SYSPULSE_AGENT_TOKEN environment variable rather than embedded in source. The fleet layer is a FastAPI backend with Pydantic validation and SQLAlchemy models that auto-enrolls agents on first sight via per-machine tokens, stores metrics in SQLite (default) or PostgreSQL (via SYSPULSE_DB_URL), exposes a single-agent ingestion endpoint, a batch ingestion endpoint, a bulk enrollment endpoint for onboarding up to 200,000 agents in one call, and fleet endpoints for agent lists, per-agent history, and 5-minute aggregate summaries. The fleet dashboard is a dark glassmorphism UI built with Chart.js that shows total/online/stale/offline KPIs, average and peak CPU/RAM/disk, a status doughnut, a top-10-by-RAM bar chart, a searchable and sortable agent table with color-coded progress bars, and a slide-in drill-down drawer with per-agent CPU/RAM history and disk breakdown. The whole stack ships with a pytest suite covering config validation, collector logic, payload schema, sender behavior (disabled, missing URL, 2xx, 4xx, retry on 5xx, timeout), system info, and mocking of psutil and requests so tests do not need a real backend or internet. Ruff enforces lint and formatting. A single syspulse.ps1 control script at the project root starts and stops the agent, single-agent dashboard, fleet server, simulated agents, load test, and shows live status, plus run scripts for setup, tests, and PyInstaller builds. Everything is documented: project overview, installation, configuration, agent user guide, testing, build EXE, security, troubleshooting, uninstall, and a running development log. SysPulse is read-only by design: it does not collect files, passwords, keystrokes, browser history, or screenshots, it does not execute remote commands, does not open a remote shell, does not modify Windows Defender or the firewall, does not install a Windows Service or startup entry, and does not require administrator rights for ordinary monitoring. Ideal for IT teams, labs, and self-hosters who want a transparent, auditable, self-hostable alternative to closed monitoring agents.",
-  "price": "14999",
+  "price": "1999",
   "photos": [
     "./assets/syspulse/p1.png",
     "./assets/syspulse/p2.png",
@@ -152,7 +152,7 @@
   "id": "prod-008",
   "name": "DataClean IQ — Excel & CSV Data Cleaning & Reporting [ React JS · Python FastAPI · Pandas · MySQL ]",
   "description": "DataClean IQ is a production-oriented, full-stack Excel and CSV data-quality platform built with React, Vite, and Tailwind CSS on the frontend and Python FastAPI, Pandas, NumPy, openpyxl, SQLAlchemy, and MySQL on the backend. Users can upload .csv and .xlsx files (up to configurable size limits) and preview the dataset with pagination, or inspect the worksheets of a workbook before choosing one. A transparent profiling engine computes row and column counts, inferred data types, unique and distinct-value counts, missing and blank values, duplicate rows, empty rows and columns, numeric min/max/mean/median/std, categorical top-N frequencies, datetime parse diagnostics, and an overall data-quality score from 0 to 100. A dedicated report page renders these metrics as KPI cards, an animated quality-score ring, column-type distribution, missing-by-column bars, and per-column deep-dive drawers with histograms, top-10 category charts, and datetime ranges. Users can filter rows server-side with a composable filter builder (equals, not-equals, contains, starts-with, ends-with, greater-than, less-than, is-empty, is-not-empty), sort any column ascending or descending, and page through up to 200 rows per page without loading the entire dataset into the browser. Authentication is handled with bcrypt password hashing (passlib, pinned bcrypt 4.0.1), JWT tokens, per-user file isolation, and ownership checks on every file, analysis, export, and delete endpoint. Uploaded files are stored privately outside the web root under randomized names; the database holds only metadata. Users can export the full dataset or only the rows matching their current filters, in CSV or Excel format, with proper MIME types and safe filename handling. A delete flow removes the file row, its physical artifact, and cascades to any related analysis; a self-service account deletion removes the user and every uploaded file. The UI is fully responsive with a persistent sidebar, top bar, skeleton loaders, toast notifications, confirmation dialogs, keyboard-accessible drawers, and a polished split-screen login and registration experience. The project ships with PowerShell dev tooling (run.ps1 to boot the stack in one command, push.ps1 to commit and push to GitHub) so any future change can be shipped in under a minute.",
-  "price": "7999",
+  "price": "999",
   "photos": [
     "./assets/dataclean/p1.png",
     "./assets/dataclean/p2.png",
