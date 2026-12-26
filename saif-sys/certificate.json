@@ -1,0 +1,11 @@
+{
+  "certificates": [
+    { "name": "ServiceNow Certified Application Developer (CAD)", "provider": "ServiceNow", "short": "CAD", "badge": "certificate/cad.html", "tags": ["ServiceNow", "Development"] },
+    { "name": "ServiceNow Certified System Administrator (CSA)", "provider": "ServiceNow", "short": "CSA", "badge": "certificate/csa.html", "tags": ["ServiceNow", "Administration"] },
+    { "name": "CIS – Configuration Management Database & CSDM", "provider": "ServiceNow", "short": "CIS-CMDB/CSDM", "badge": "certificate/cis-cmdb-csdm.html", "tags": ["ServiceNow", "ITSM", "CMDB"] },
+    { "name": "CIS – Discovery", "provider": "ServiceNow", "short": "CIS-DISCO", "badge": "certificate/cis-disco.html", "tags": ["ServiceNow", "Discovery"] },
+    { "name": "Microsoft Certified: Fabric Analytics Engineer Associate", "provider": "Microsoft", "short": "DP-600", "badge": "certificate/dp.svg", "tags": ["Microsoft", "Fabric", "Analytics"] },
+    { "name": "Claude Developer – CCDV-F", "provider": "Anthropic", "short": "CCDV-F", "badge": "certificate/claude-dev.html", "tags": ["AI", "Automation"] },
+    { "name": "McKinsey Forward Program", "provider": "McKinsey & Company", "short": "McKinsey Forward", "badge": "certificate/mckensy-forwrd.html", "tags": ["Leadership", "Professional"] }
+  ]
+}
